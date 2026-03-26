@@ -15,10 +15,10 @@ How to run the Blood Bank & Donor Management System Using PHP and MySQL
 7. Run the script http://localhost/bbdms
 
 **************************Admin Credential***********************
-Username: admin
-Password: Test@123
+Username: meet
+Password: Meet@0621
 
 **************************Donor Credential**********************
-Username: amitk@gmail.com
-Password: Test@123
+Username: meetkoshiya0621@gmail.com
+Password: Meet@021
 Or Register a new user.
