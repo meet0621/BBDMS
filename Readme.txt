@@ -19,6 +19,6 @@ Username: meet
 Password: Meet@0621
 
 **************************Donor Credential**********************
-Username: meetkoshiya0621@gmail.com
-Password: Meet@021
+Username: meetkoshiya08@gmail.com
+Password: Meet@0621
 Or Register a new user.
